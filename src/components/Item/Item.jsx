@@ -7,8 +7,8 @@ const Item = (props) => {
             </div>
             <p> {props.name} </p>
             <div className="item-price">
-                <p className="new_price"> {props.new_price} </p>
-                <p className="old_price"> {props.old_price} </p>
+                <p className="new_price">${props.new_price} </p>
+                <p className="old_price">${props.old_price} </p>
             </div>
         </div>
     )

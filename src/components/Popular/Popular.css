@@ -1,19 +1,28 @@
 .popular {
     display: flex;
-    align-items: center;
-    justify-content: center;
     flex-direction: column;
-       margin-top: 40px;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+}
+
+.popular-item {
+    display: flex;
+    gap: 20px;
 }
 
 .popular h1 {
+    margin-top: 50px;
     color: #262626;
+    text-align: center;
 }
 
 .popular hr {
+    margin-top: 20px;
     width: 200px;
     height: 4px;
-    margin-top: 14px;
+    margin-top: 4px;
     border-radius: 10px;
     background: #000;
 }
