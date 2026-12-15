@@ -1,0 +1,19 @@
+.popular {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+       margin-top: 40px;
+}
+
+.popular h1 {
+    color: #262626;
+}
+
+.popular hr {
+    width: 200px;
+    height: 4px;
+    margin-top: 14px;
+    border-radius: 10px;
+    background: #000;
+}

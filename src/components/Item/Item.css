@@ -1,0 +1,25 @@
+.item {
+    width: 350px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 90vh;
+
+}
+
+.item-img {
+    width: 350px;
+}
+
+.item-price {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.old_price {
+    text-decoration: line-through;
+    color: #262626;
+}
