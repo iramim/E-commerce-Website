@@ -4,6 +4,7 @@ import Shop from "./pages/Shop";
 import LoginSignup from "./pages/LoginSignup";
 import Cart from "./pages/Cart";
 import ShopCategory from "./pages/ShopCategory";
+import Footer from "./components/Footer/Footer";
 
 const App = () => {
   return (
@@ -17,6 +18,7 @@ const App = () => {
         <Route path="/cart" element={<Cart />} ></Route>
         <Route path="/login" element={<LoginSignup />} ></Route>
       </Routes>
+      <Footer />
     </div>
   )
 }
