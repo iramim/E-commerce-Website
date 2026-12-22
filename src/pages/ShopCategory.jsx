@@ -1,7 +1,36 @@
-const ShopCategory = () => {
+import all_product from "../components/Assets/all_product"
+import dropdown_icon from "../components/Assets/dropdown_icon.png"
+import Item from "../components/Item/Item";
+
+const ShopCategory = (props) => {
     return (
-        <div>
-            <h1>hi three</h1>
+        <div className="shop-category">
+            <p>
+                <span>
+                    <img src={props.banner} alt="" />
+                </span>
+            </p>
+            <div className="sort">
+                <p>Showing 1-12 out of 36 Products</p>
+                <div className="sort-icon">
+                    <p> Sort by <img src={dropdown_icon} alt="" /> </p>
+                </div>
+            </div>
+            <div className="products">
+                {all_product.map((item, i) => {
+                    if (props.category === item.category) {
+                        return (
+                            <Item key={i}
+                                id={item.id}
+                                name={item.name}
+                                image={item.image}
+                                new_price={item.new_price}
+                                old_price={item.old_price} />
+                        )
+                    }
+
+                })}
+            </div>
         </div>
     )
 }
