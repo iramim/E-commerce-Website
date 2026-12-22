@@ -1,5 +1,6 @@
 .item {
-    width: 350px;
+    width: 100%;
+    min-width: 0;
     font-size: 18px;
     display: flex;
     align-items: center;

@@ -1,0 +1,47 @@
+.shop-category {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.banner {
+    width: 83%;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sort {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    justify-content: space-between;
+    width: 83%;
+}
+
+.sort span {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.sort P {
+    font-size: 18px;
+    color: #262626;
+}
+
+.sort-icon {
+    padding: 10px 20px;
+    border-radius: 30px;
+    border: 1px solid #757474;
+    cursor: pointer;
+}
+
+.products {
+    display: grid;
+    align-items: start;
+    gap: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    width: 83%;
+    margin: 40px auto 0;
+}
