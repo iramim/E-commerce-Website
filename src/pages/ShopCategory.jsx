@@ -28,8 +28,9 @@ const ShopCategory = (props) => {
                                 old_price={item.old_price} />
                         )
                     }
-
+                    else null;
                 })}
+
             </div>
         </div>
     )
