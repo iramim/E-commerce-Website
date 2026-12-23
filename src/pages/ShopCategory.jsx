@@ -31,6 +31,9 @@ const ShopCategory = (props) => {
                 })}
 
             </div>
+            <div className="show-more-btn">
+                Show More
+            </div>
         </div>
     )
 }

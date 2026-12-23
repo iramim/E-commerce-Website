@@ -45,3 +45,22 @@
     width: 83%;
     margin: 40px auto 0;
 }
+
+.show-more-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 60px;
+    width: 200px;
+    border-radius: 35px;
+    color: #fff;
+    margin-top: 80px;
+    background: rgb(160, 158, 158);
+    cursor: pointer;
+}
+
+.show-more-btn:hover {
+    background: rgb(228, 226, 226);
+    color: #262626;
+    transition: .3s;
+}
